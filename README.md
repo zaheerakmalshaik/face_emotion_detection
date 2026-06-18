@@ -4,7 +4,7 @@
 
 ### Requirements
 
-- Python 3.3+ or Python 2.7
+- Python 3.3+ 
 - macOS or Linux 
 
 ### 
